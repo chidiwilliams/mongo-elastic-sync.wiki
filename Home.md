@@ -1,4 +1,4 @@
-Welcome to the mongo-elastic wiki!
+Welcome to the mongo-elastic-sync wiki!
 
 ## Roadmap to v1
 
@@ -11,5 +11,3 @@ Welcome to the mongo-elastic wiki!
 - [x] Initial Mongo dump
 
 - [ ] Tail change stream
-
-- [ ] Rename to mongo-elastic-sync
